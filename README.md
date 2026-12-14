@@ -25,7 +25,7 @@ class Kush(models.Model):
 
 ## 🧩 What I work on at Odoo
 
-**The core product.** Fixes and improvements in the framework and the business apps, reviewed and merged through Odoo's own pipeline (10 commits on `master` in 2026 so far):
+**The core product.** Fixes and improvements in the framework and the business apps, reviewed and merged through Odoo's own pipeline:
 
 | Area | Examples of the work |
 | --- | --- |
