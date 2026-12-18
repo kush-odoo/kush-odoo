@@ -56,24 +56,43 @@ class Kush(models.Model):
 
 ## 🤖 Making AI useful for Odoo developers
 
+Open source, used daily on the Odoo codebase:
+
 <table>
 <tr>
-<td width="50%" valign="top">
+<td width="33%" valign="top">
 
 ### [odoo-skills](https://github.com/kush-odoo/odoo-skills)
-Six open agent skills for Odoo work: bug analysis against git history, dead-code cleanup, senior design review, "prove it" habits, Owl 3 migration specs, and a domain expert for the services apps that relearns itself from the current code.
+Six agent skills for Odoo work: bug analysis against git history, dead-code cleanup, senior design review, "prove it" habits, Owl 3 migration specs, and a domain expert for the services apps that relearns itself from the current code.
 
 [Guided tour →](https://kush-odoo.github.io/odoo-skills/)
 
 </td>
-<td width="50%" valign="top">
+<td width="33%" valign="top">
 
-### My agentic workbench
-One setup shared by Claude Code, Gemini CLI and Antigravity: **7 tiered subagents**, **17+ progressive-disclosure skills**, a multi-agent bug-hunt pipeline (hunt → verify in a browser → archive), cross-model second opinions, and guardrails written as code: one permission policy, sandboxing, secret and PII redaction, context handoffs.
+### [odoo-test-guideline](https://github.com/kush-odoo/odoo-test-guideline)
+When to add, extend or skip a test, at which level (Python, HOOT or tour), and which existing tests can go. Built from a read of the whole suite: **~38,200 Python tests, 23,400 HOOT tests, 1,800 tours**. Evaluated on real cases: **21/21 checks with the skills, 16/21 without**.
+
+[Summary page →](https://kush-odoo.github.io/odoo-test-guideline/artifact.html)
+
+</td>
+<td width="33%" valign="top">
+
+### [agentic-workbench](https://github.com/16kush/agentic-workbench)
+The setup behind them, shared by Claude Code, Gemini CLI and Antigravity: **7 tiered subagents**, a hunt → verify in a browser → archive bug pipeline, cross-model second opinions, and guardrails written as code: one permission policy for three CLIs, sandboxing, secret and PII redaction.
+
+[Session manager →](https://github.com/16kush/agent-session-manager)
 
 </td>
 </tr>
 </table>
+
+## 🧭 How I work
+
+- **Prove it before saying done.** A regression test that fails without the fix, a fresh run after the change, numbers before and after an optimization.
+- **Smallest diff that solves it.** No drive-by reformatting; the why goes in the commit body, so the next person and the forward-port bot have it.
+- **Fix the cause, not the symptom.** Narrow where the bug happens, check every way the value can change, then pick the layer that owns the fix.
+- **Make the rule a tool.** When I catch the same mistake twice, it becomes a skill, a lint rule or a hook, and it gets an eval so I can tell whether it helps.
 
 ## 🛠️ Tech I use
 
