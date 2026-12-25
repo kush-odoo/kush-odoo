@@ -71,7 +71,7 @@ Six agent skills for Odoo work: bug analysis against git history, dead-code clea
 <td width="33%" valign="top">
 
 ### [odoo-test-guideline](https://github.com/kush-odoo/odoo-test-guideline)
-When to add, extend or skip a test, at which level (Python, HOOT or tour), and which existing tests can go. Built from a read of the whole suite: **~38,200 Python tests, 23,400 HOOT tests, 1,800 tours**. Evaluated on real cases: **21/21 checks with the skills, 16/21 without**.
+When to add, extend or skip a test, at which level (Python, HOOT or tour), and which existing tests can go. Built from a read of the whole suite: **~38,200 Python tests, 23,400 HOOT tests, 1,800 tours**. Evaluated on real cases: **21/21 checks with the skills, 16/21 without**. Ships with `odoo-test-check`, scripts that lint the tests you changed, find where a new test belongs and rank where a run spends its time.
 
 [Summary page →](https://kush-odoo.github.io/odoo-test-guideline/artifact.html)
 
@@ -79,7 +79,7 @@ When to add, extend or skip a test, at which level (Python, HOOT or tour), and w
 <td width="33%" valign="top">
 
 ### [agentic-workbench](https://github.com/16kush/agentic-workbench)
-The setup behind them, shared by Claude Code, Gemini CLI and Antigravity: **7 tiered subagents**, a hunt → verify in a browser → archive bug pipeline, cross-model second opinions, and guardrails written as code: one permission policy for three CLIs, sandboxing, secret and PII redaction.
+The setup behind them, shared by Claude Code, Gemini CLI and Antigravity: **7 tiered subagents**, a hunt → verify in a browser → archive bug pipeline, cross-model second opinions, and browser QA driven by plain-language flow files that use Odoo the way a person does, and guardrails written as code: one permission policy for three CLIs, a command guard that sees through subshells and wrappers, sandboxing, secret and PII redaction, and a lessons log that turns every repeated mistake into a rule.
 
 [Session manager →](https://github.com/16kush/agent-session-manager)
 
