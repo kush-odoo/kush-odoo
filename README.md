@@ -11,7 +11,7 @@
 
 ## Hi, I'm Kush 👋
 
-I'm a Software Engineer at **Odoo** in Gandhinagar, India, since January 2024. This is my work account: by day I build and fix the Odoo framework and its business apps, and on the side I build AI tooling that makes Odoo development faster and safer. My personal projects live on [@16kush](https://github.com/16kush).
+I've been a Software Engineer at **Odoo** since January 2024, based in Ahmedabad, India. This is my work account: I build and fix the Odoo framework and its business apps, and on the side I build AI tooling that makes Odoo development faster and safer. My personal projects live on [@16kush](https://github.com/16kush).
 
 ```python
 class Kush(models.Model):
@@ -71,7 +71,7 @@ Six agent skills for Odoo work: bug analysis against git history, dead-code clea
 <td width="33%" valign="top">
 
 ### [odoo-test-guideline](https://github.com/kush-odoo/odoo-test-guideline)
-When to add, extend or skip a test, at which level (Python, HOOT or tour), and which existing tests can go. Built from a read of the whole suite: **~38,200 Python tests, 23,400 HOOT tests, 1,800 tours**. Evaluated on real cases: **21/21 checks with the skills, 16/21 without**. Ships with `odoo-test-check`, scripts that lint the tests you changed, find where a new test belongs and rank where a run spends its time.
+When to add, extend or skip a test, at which level (Python, HOOT or tour), and which existing tests can go. Built from a read of the whole suite: **~38,200 Python tests, 23,400 HOOT tests, 1,800 tours**. Evaluated on real cases: **4/4 with the skills on the case that separates them, 0/4 without**. Ships with `odoo-test-check`, scripts that lint the tests you changed, find where a new test belongs and rank where a run spends its time.
 
 [Summary page →](https://kush-odoo.github.io/odoo-test-guideline/artifact.html)
 
