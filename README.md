@@ -11,7 +11,7 @@
 
 ## Hi, I'm Kush 👋
 
-I'm a Software Engineer at **Odoo** in Gandhinagar, India, since January 2024. This is my work account: by day I build and fix the Odoo framework and its business apps, and on the side I build AI tooling that makes Odoo development faster and safer. My personal projects live on [@16kush](https://github.com/16kush).
+I've been a Software Engineer at **Odoo** since January 2024, based in Ahmedabad, India. This is my work account: I build and fix the Odoo framework and its business apps, and on the side I build AI tooling that makes Odoo development faster and safer. My personal projects live on [@16kush](https://github.com/16kush).
 
 ```python
 class Kush(models.Model):
